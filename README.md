@@ -1,3 +1,5 @@
+![mstsc-tunnel 客户端界面](docs/interface.svg)
+
 # mstsc-tunnel — RDP 内网穿透与中继安全系统
 
 [English](README_EN.md) | 中文
