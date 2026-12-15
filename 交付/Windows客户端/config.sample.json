@@ -1,0 +1,41 @@
+{
+  "servers": [
+    {
+      "id": "example-a",
+      "name": "server-a",
+      "host": "203.0.113.11",
+      "ssh_port": 22222,
+      "username": "root",
+      "password": "",
+      "remote_port": 13389
+    },
+    {
+      "id": "example-b",
+      "name": "server-b",
+      "host": "203.0.113.12",
+      "ssh_port": 22223,
+      "username": "root",
+      "password": "",
+      "remote_port": 13389
+    },
+    {
+      "id": "example-c",
+      "name": "server-c",
+      "host": "203.0.113.13",
+      "ssh_port": 22224,
+      "username": "root",
+      "password": "",
+      "remote_port": 13389
+    }
+  ],
+  "tunnel_offset": 1000,
+  "local_addr": "127.0.0.1",
+  "local_port": 3389,
+  "bind_addr": "",
+  "auto_start": true,
+  "auto_connect": true,
+  "start_minimized": true,
+  "keepalive": 30,
+  "reconnect": true,
+  "verify_hostkey": true
+}
