@@ -1,3 +1,24 @@
+<img width="888" height="1134" alt="image" src="https://github.com/user-attachments/assets/74a5a0e0-70ba-4b77-89ab-3bff79272623" />
+
+This section is handwritten:
+This is a program I built with AI. The goal is to use the server's SSH port and a self-designated server RDP forwarding port, carry traffic over SSH, and forward RDP traffic to the specified port.
+
+What it ultimately achieves is forwarding RDP traffic through the server's public IP — the effect is similar to Sunflower (向日葵) remote control, except the traffic stays in your own hands, and it is not Sunflower's compressed traffic forwarding. Looking at the reference screenshot, you can probably figure out how it is used.
+
+A quick note on usage:
+
+1. Enter the server's login info and specify the local computer's "forwarding port". Fill in the local machine's RDP info — usually `127.0.0.1:3389`.
+
+2. Connect to the server. If the connection is normal, you can save the settings.
+
+3. After a successful connection, in the "Server-side Management" section, click "Install/Update Server" — the program will deploy the server-side code for you. It only needs to be deployed once, unless you update the program version later.
+
+4. Now you can RDP-connect to the local machine. The connection IP:port is `Server IP : RDP forwarding port`, where the forwarding port is the one you filled in in step 1.
+
+Note: I configured it to only allow Chinese (CN) network segments to connect to the local RDP, in order to block attacks — after all, most attacks are launched via purchased international lines. You can also remove this restriction yourself; just let AI modify it based on the existing program.
+
+Everything after this was written by AI — I'm not sure if it's correct either.
+
 # mstsc-tunnel — RDP NAT Traversal & Relay Security System
 
 English | [中文](README.md)
