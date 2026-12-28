@@ -1,6 +1,6 @@
-<img width="444" height="567" alt="image" src="https://github.com/user-attachments/assets/10bd4301-36f6-47b6-8929-7cd7fdf52285" />
+<img width="888" height="1134" alt="cb6006a4-0d64-4a8d-871e-e3673263f0c1" src="https://github.com/user-attachments/assets/f94c2fee-305b-413a-98dd-ed37d7b0bf5b" />
 
-本段是人工写的：这是我用AI制作的程序，目的是通过服务器SSH端口和自己指定的服务器RDP转发端口，走SSH流量，将RDP流量转发到指定端口。
+本段是手工写的：这是我用AI制作的程序，目的是通过服务器SSH端口和自己指定的服务器RDP转发端口，走SSH流量，将RDP流量转发到指定端口。
 最终实现的是，将RDP流量通过服务器的公网IP进行转发，优点类似向日葵远控的作用。但流量是在自己手上，而且也非向日葵的压缩式流量转发。
 参考程序截图，估计大家能知道是怎么用的了。
 
